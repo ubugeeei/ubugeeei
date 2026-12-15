@@ -1,5 +1,5 @@
 Core Team of  
-[Vue.js](https://github.com/vuejs), [Vue.js JP](https://github.com/vuejs-jp), [Vite+](https://github.com/voidzero-dev/vite-plus)
+[Vue.js](https://github.com/vuejs), [Vite+](https://github.com/voidzero-dev/vite-plus)
 
 ---
 
@@ -9,7 +9,7 @@ Chief Engineer of
 ---
 
 Creator of  
-[chibivue](https://github.com/chibivue-land/chibivue), [Vize](https://github.com/ubugeeei/vize), [Ox Content](https://github.com/ubugeeei/ox-content), [uf](https://github.com/ubugeeei-prod/uf), [corsa-bind](https://github.com/ubugeeei/corsa-bind), [tynix](https://github.com/ubugeeei/tynix), [vuefes-2025-website](https://github.com/vuejs-jp/vuefes-2025-website)
+[chibivue](https://github.com/chibivue-land/chibivue), [Vize](https://github.com/ubugeeei-prod/vize), [Ox Content](https://github.com/ubugeeei-prod/ox-content), [uf](https://github.com/ubugeeei-prod/uf), [corsa-bind](https://github.com/ubugeeei-prod/corsa-bind), [tynix](https://github.com/ubugeeei-prod/tynix), [agda-oxide](https://github.com/ubugeeei-prod/agda-oxide), [vuefes-2025-website](https://github.com/vuejs-jp/vuefes-2025-website)
 
 ---
 
@@ -19,3 +19,4 @@ Blog:
 ---
 
 <img height="320" src="https://github.com/ubugeeei/sponsors/blob/main/sponsors-transparent.png?raw=true&v=8390928">
+
